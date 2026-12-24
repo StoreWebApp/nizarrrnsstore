@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><svg class="logo draw" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M50 6 90 28V72L50 94 10 72V28Z"/><path pathLength="1" d="M30 38H70L65 68H35Z"/><path pathLength="1" d="M40 38C40 22 60 22 60 38"/></svg><p class="nama-toko"></p></div>
+<header><a class="brand" href="#home"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M50 6 90 28V72L50 94 10 72V28Z"/><path pathLength="1" d="M30 38H70L65 68H35Z"/><path pathLength="1" d="M40 38C40 22 60 22 60 38"/></svg><span class="nama-toko"></span></a><button id="keluar" class="garis">Keluar</button></header>
+<nav><a href="#home">Ringkasan</a><a href="#produk">Produk</a><a href="#pesanan">Pesanan</a><a href="#member">Member</a><a href="#pengaturan">Pembayaran</a></nav>
+<main id="isi"></main>
+<div id="toast" role="status" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="common.js"></script><script src="admin.js"></script>
+</body>
+</html>
