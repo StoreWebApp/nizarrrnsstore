@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loader"><svg class="logo draw" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M50 6 90 28V72L50 94 10 72V28Z"/><path pathLength="1" d="M30 38H70L65 68H35Z"/><path pathLength="1" d="M40 38C40 22 60 22 60 38"/></svg><p class="nama-toko"></p></div>
+<main class="auth"><svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" d="M50 6 90 28V72L50 94 10 72V28Z"/><path pathLength="1" d="M30 38H70L65 68H35Z"/><path pathLength="1" d="M40 38C40 22 60 22 60 38"/></svg><h1>Daftar</h1>
+<form id="form-register">
+<label>Username<input name="username" required pattern="[A-Za-z0-9_]{3,20}" title="3-20 huruf, angka, atau garis bawah" autocomplete="username" autocapitalize="none"></label>
+<label>Email aktif<input name="email" type="email" required autocomplete="email"></label>
+<label>Password<input name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+<label>Konfirmasi password<input name="konfirmasi" type="password" required minlength="8" autocomplete="new-password"></label>
+<button>Buat akun</button>
+</form>
+<p>Sudah punya akun? <a href="login.html">Masuk</a></p></main>
+<div id="toast" role="status" hidden></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="common.js"></script><script src="auth.js"></script>
+</body>
+</html>
